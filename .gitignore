@@ -13,3 +13,5 @@ out/
 .agent_pending_vercel_deploy.json
 .agent_vercel_token
 .agent_vercel_project.json
+.agent_last_github_url
+.agent_github_publish_mode

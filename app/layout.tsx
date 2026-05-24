@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "FORTNIGHT - Epic Dark Fantasy Battle Game",
-  description: "Enter a world of ancient wars, mythological kingdoms, and legendary battles. Experience the ultimate dark fantasy RPG.",
+  title: "Dark Rangers - Elite Gaming Community",
+  description: "Join the Dark Rangers. The ultimate gaming experience awaits.",
 };
 
 export default function RootLayout({
@@ -16,9 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} font-sans antialiased bg-background text-foreground`}>
-        {children}
-      </body>
+      <body className={inter.className}>{children}</body>
     </html>
   );
 }
